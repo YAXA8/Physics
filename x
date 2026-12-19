@@ -1,1 +1,2 @@
 in x**2 we dont have real whole slope. and known regular slope of it is just a mean of forward slope and backward of it. in fact, as said it has two real different slopes which if you consider slope a uniform thing it doesnt have any.
+its funny that even x3 and x4 have two slopes(with this new definition of slope) each and not more.the reason behind it is that the very slope it self is determined through variations on x and x has only two directions
